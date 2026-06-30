@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Wallace_multiplier.srcs/sources_1/new/Full_adder.v" \
+"../../../../Wallace_multiplier.srcs/sources_1/new/Half_Adder.v" \
+"../../../../Wallace_multiplier.srcs/sources_1/new/Wallace_tm.v" \
+"../../../../Wallace_multiplier.srcs/sim_1/new/wallace_tm_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
